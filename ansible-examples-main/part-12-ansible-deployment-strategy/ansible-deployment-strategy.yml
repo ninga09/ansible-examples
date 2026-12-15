@@ -1,8 +1,8 @@
 ---
-- name: Example Ansible playbook for Handlers
+- name: Rolling deployment example
   hosts: all
-  become: yes
-  remote_user: ubuntu
+  become: true
+  serial: 1
   roles:
     - custom-role
 
